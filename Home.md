@@ -14,3 +14,6 @@ I have access to Microsoft Azure resources, and will utilise these. I am present
 
 **Learning Resources**<br>
 I am starting out with this video course: https://www.youtube.com/watch?v=rfscVS0vtbw
+
+**Time Resouces**<br>
+I intend to work on this git for 30-60 minutes daily.
