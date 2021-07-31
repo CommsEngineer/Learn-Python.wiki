@@ -16,4 +16,4 @@ I have access to Microsoft Azure resources, and will utilise these. I am present
 I am starting out with this video course: https://www.youtube.com/watch?v=rfscVS0vtbw
 
 **Time Resouces**<br>
-I intend to work on this git for 30-60 minutes daily.
+I intend to work on this git for a minimum of 30-60 minutes daily.
