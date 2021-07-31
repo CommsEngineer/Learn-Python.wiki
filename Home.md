@@ -3,13 +3,13 @@ This is one mans attempt to Learn-Python! (and github at the same time)
 **Why am I learning Python?**<br>
 I am a career IT professional, but I presently work exclusively with physical IT infrastructure. My long term goal is to earn a living working from home, where I can be around my wife and my child when I'm needed, and work when I am not. I am working on learning Python as well as cloud technologies because these are the closest related technologies to my current strengths, which are networking and physical cloud infrastructure.
 
-**What is Python and what can I use it for?**
-Python is a programming language which I have selected because it is commonly used in network automation, and because I have had some limited exposure to it when tinkering with some fun hardware projects on Raspberry Pi's in the past.
+**What is Python and what can I use it for?**<br>
+Python is a programming language which I have selected because it is commonly used in network automation, and because I have had some limited exposure to it when tinkering with some fun hardware projects on Raspberry Pi's in the past.<br>
 I will list some projects here in due course.
 
-**Hardware resources - Where can I run my code?**
-I have access to a low powered "netbook" type device. Ideally I need to run most of my code in the cloud as this device is quite under-powered.
+**Hardware resources - Where can I run my code?**<br>
+I have access to a low powered "netbook" type device. Ideally I need to run most of my code in the cloud as this device is quite under-powered.<br>
 I have access to Microsoft Azure resources, and will utilise these. I am presently unsure of how to run code within Github.
 
-**Learning Resources**
+**Learning Resources**<br>
 I am starting out with this video course: https://www.youtube.com/watch?v=rfscVS0vtbw
