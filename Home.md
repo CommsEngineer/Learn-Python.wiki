@@ -6,7 +6,12 @@ I am working on learning Python as well as cloud technologies because these are 
 
 **What is Python and what can I use it for?**<br>
 Python is a programming language which I have selected because it is commonly used in network automation, and because I have had some limited exposure to it when tinkering with some fun hardware projects on Raspberry Pi's in the past.<br>
-I will list some projects here in due course.
+I will list some projects here in due course.<br>
+Some Ideas I have are:<br>
+ - A food planner that can online shop<br>
+ - A personal budgeting helper bot - financial health checker<br>
+ - An IOT solution for an azure based voice recognition<br>
+ - I would like to make a mobile application as a user interface for the above.<br>
 
 **Hardware resources - Where can I run my code?**<br>
 I have access to a low powered "netbook" type device. Ideally I need to run most of my code in the cloud as this device is quite under-powered.<br>
