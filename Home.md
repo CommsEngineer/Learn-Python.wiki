@@ -10,8 +10,10 @@ I will list some projects here in due course.<br>
 Some Ideas I have are:<br>
  - A food planner that can online shop<br>
  - A personal budgeting helper bot - financial health checker<br>
- - An IOT solution for an azure based voice recognition<br>
  - I would like to make a mobile application as a user interface for the above.<br>
+ - An IOT solution for an azure based voice recognition<br>
+ - An one click application that automatically spins up Azure VM and opens the remote desktop, and spins down the VM when the remote desktop is closed.
+ - A resources manager for this netbook.
 
 **Hardware resources - Where can I run my code?**<br>
 I have access to a low powered "netbook" type device. Ideally I need to run most of my code in the cloud as this device is quite under-powered.<br>
